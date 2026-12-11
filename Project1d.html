@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get notes | Fast Firm</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Instrument+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="Project2.css">
+<link rel="icon" type="image/png" sizes="512x512" href="android-chrome-512x512.png">
+<link rel="apple-touch-icon" href="android-chrome-512x512.png">
+</head>
+<body>
+<header class="nav" id="nav">
+  <a href="Project1.html" class="brand" aria-label="Fast Firm home"><svg class="mark" viewBox="0 0 96 90" aria-hidden="true"><path d="M44 18h46l-4 11H41z" fill="#ffc400"/><path d="M44 18h12L40 72H28z" fill="#ffc400"/><path d="M47 38h35l-3 11H46z" fill="#fff"/><rect x="6" y="58" width="22" height="3.2" rx="1.6" fill="#ffc400"/><rect x="11" y="65" width="19" height="3.2" rx="1.6" fill="#ffc400" opacity=".6"/><rect x="16" y="72" width="14" height="3.2" rx="1.6" fill="#ffc400" opacity=".35"/></svg><span>FAST FIRM</span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">Menu</button>
+  <nav id="mainNav"><a href="Project1.html">Home</a><a href="Project1a.html">Programs</a><a href="Project1b.html">Notes</a><a href="Project1c.html">About</a><a href="Project1e.html">Contact</a><a class="pill" href="Project1d.html">Get notes</a></nav>
+</header>
+<section class="pagehead"><h1>Get your notes</h1><p class="lead">You provide us your details, we provide you notes.</p></section>
+<section class="section">
+  <p class="sub">Fill in your details. We open WhatsApp with your request ready to send, and we reply with your notes.</p>
+  <div class="form">
+    <label>Your name<input id="fName" type="text" autocomplete="name" placeholder="Ali Khan"></label>
+    <label>Your WhatsApp number<input id="fPhone" type="tel" autocomplete="tel" placeholder="03XX XXXXXXX"></label>
+    <label>Program<select id="fProg"><option>BS CS</option><option>BS DS</option><option>BS AI</option><option>BS SE</option></select></label>
+    <label>Semester<select id="fSem"></select></label>
+    <label class="wide">Subject and topics you need<textarea id="fTopic" rows="3" placeholder="For example: Data Structures, linked lists and trees"></textarea></label>
+    <p class="err wide" id="fErr" role="alert"></p>
+    <button class="btn btn-wa wide" id="fSend">Send my details on WhatsApp</button>
+  </div>
+</section>
+<footer>© <span id="yr"></span> Fast Firm. Founded by Muhammad Afnan Raza.</footer>
+<script src="Project3.js"></script>
+</body>
+</html>
