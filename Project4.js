@@ -4,7 +4,7 @@ const NOTES = [
   {
     t: "Network Security",
     cat: "BS CY",
-    d: "Firewalls, encryption, VPNs and common cyber attacks explained simply.",
+    d: "Firewalls, cryptography, VPNs and common cyber attacks explained simply.",
     tags: "cyber security cryptography firewall network"
   },
   {
@@ -54,7 +54,7 @@ function render() {
       <p class="full">${esc(n.d)}</p>
       ${n.sections
         ? `<button class="btn btn-main" data-open="${i}">Read note</button>`
-        : `<a class="btn btn-dark" href="Project1d.html?topic=${encodeURIComponent(n.t)}">${n.cat === "BS CY" ? "Request Cyber Security notes" : "Request this note"}</a>`}
+        : `<a class="btn btn-dark" href="Project1d.html?topic=${encodeURIComponent(n.t)}">Request this note</a>`}
     </article>
   `).join("");
 
