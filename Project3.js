@@ -27,6 +27,12 @@ const PROGRAMS = [
     full: "Software Engineering",
     c: "#f0562b",
     subs: ["Requirements", "Software Design", "Testing", "Web Development", "Project Management", "Databases"]
+  },
+  {
+    k: "BS CY",
+    full: "Cyber Security",
+    c: "#00a8b5",
+    subs: ["Network Security", "Cryptography", "Ethical Hacking", "Digital Forensics", "Information Security", "Linux"]
   }
 ];
 
