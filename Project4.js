@@ -1,5 +1,3 @@
-// Notes page only: search, filter and the note viewer.
-// To add a note: add an object to NOTES. "sections" is optional; without it the card shows "Request this note".
 const NOTES = [
   {
     t: "Network Security",

@@ -1,5 +1,4 @@
-// Shared script: runs on every page. Every block checks the element exists first.
-const WA_NUMBER = "923708459161"; // 03708459161 in international format
+const WA_NUMBER = "923708459161"; 
 const $ = id => document.getElementById(id);
 
 // Programs (edit the subjects freely)
@@ -36,7 +35,7 @@ const PROGRAMS = [
   }
 ];
 
-// Mobile menu: Menu button dabane par links khulte hain
+
 const menuBtn = $("menuBtn");
 if (menuBtn) {
   menuBtn.onclick = () => {
@@ -46,7 +45,7 @@ if (menuBtn) {
   };
 }
 
-// Programs page: cards link to the form with the program preselected
+
 const cards = $("cards");
 if (cards && cards.classList.contains("cards") && !cards.children.length) {
   cards.innerHTML = PROGRAMS.map(p => `
@@ -61,7 +60,6 @@ if (cards && cards.classList.contains("cards") && !cards.children.length) {
   `).join("");
 }
 
-// Form page
 if ($("fSem")) {
   $("fSem").innerHTML = Array.from({ length: 8 }, (_, i) => `<option>Semester ${i + 1}</option>`).join("");
 
@@ -101,7 +99,6 @@ if ($("fSem")) {
   };
 }
 
-// Contact page
 if ($("waDirect")) {
   $("waDirect").href = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent("Hello Fast Firm, I would like to get notes.")}`;
 }
